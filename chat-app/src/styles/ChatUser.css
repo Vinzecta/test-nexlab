@@ -71,3 +71,10 @@ p {
     color: #c8c8c8;
     font-weight: lighter;
 }
+
+.message {
+    max-width: 50%;
+    white-space: nowrap; 
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
