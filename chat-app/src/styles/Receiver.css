@@ -1,0 +1,19 @@
+.receiverContainer {
+    display: flex;
+    flex-direction: row-reverse;
+    margin-bottom: 20px;
+}
+
+.receiverMessage {
+    max-width: 50%;
+}
+
+.receiverMessage p {
+    padding: 10px 20px;
+    background-color: #268af1;
+    color: white;
+    border-radius: 20px;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    font-weight: 500;
+}

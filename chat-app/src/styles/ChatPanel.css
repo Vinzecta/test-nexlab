@@ -1,0 +1,97 @@
+.chatPanelContainer {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.chatPanelHeader h1 {
+    font-size: 20px;
+    line-height: 1.5;
+}
+
+.chatPanelHeader {
+    width: 98%;
+    padding: 0 0 16px 0;
+    border-bottom: 1px solid #000;
+}
+
+.chatPanelMessages {
+    padding: 20px;
+    flex: 1;
+    overflow-y: auto;
+}
+
+.chatPanelBody {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    min-height: 0;
+}
+
+.chatPanelInput input {
+    width: 98%;
+    font-size: 12px;
+    padding: 20px 80px 20px 40px;
+    background: white;
+}
+
+.chatPanelSendIcons {
+    display: flex;
+    gap: 10px;
+}
+
+.smileIcon {
+    font-size: 20px;
+    position: absolute;
+    left: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.chatPanelInput {
+    position: relative;
+    height: fit-content;
+    display: flex;
+}
+
+.chatPanelSendIcons {
+    position: absolute;
+    right: 30px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.paperclipIcon {
+    font-size: 12px;
+    margin: auto 0;
+}
+
+.paperPlaneIconContainer {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: linear-gradient(0deg, #4facfe, #00f2fe); 
+    color: white;
+    font-size: 15px;
+}
+
+.paperPlaneIcon {
+    margin-left: 4px;
+    margin-top: 9px;
+}
+
+::-webkit-scrollbar {
+    width: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+  
+}
+
+.chatuser {
+    color: #c8c8c8;
+    font-weight: 300;
+}

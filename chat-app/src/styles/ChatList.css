@@ -1,0 +1,48 @@
+.chatListContainer {
+    display: flex;
+    flex-direction: column;
+    flex: 0 0 40%;
+    min-height: 0;
+}
+
+.search {
+    width: 85%;
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    font-size: 16px;
+}
+
+.search svg {
+    position: absolute;
+    color: #999;
+    pointer-events: none;
+}
+
+.search input {
+    width: 100%;
+    padding: 20px 0px 20px 30px;
+    border-bottom: solid 1px #000
+}
+
+input:focus {
+    outline: none;
+}
+
+.chatList {
+    margin-top: 20px;
+    width: 90%;
+    flex: 1;
+    min-height: 0;
+    overflow-y: scroll;
+}
+
+.chatList::-webkit-scrollbar {
+    width: 5px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 10px;
+  
+}

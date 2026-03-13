@@ -1,0 +1,73 @@
+p {
+    font-size: 12px;
+}
+
+.chatUserContainer {
+    width: 95%;
+    margin-bottom: 10px;
+    background: white;
+    padding: 15px 10px;
+    position: relative;
+    box-shadow: rgba(149, 157, 165, 0.2) 0px 8px 24px;
+    cursor: pointer;
+    transition: transform 0.2s ease;
+}
+
+.chatUserContainer:hover {
+    transform: scale(1.1);
+}
+
+.userAvatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.chatTime {
+    font-size: 9px;
+    position: absolute;
+    right: 10px;
+    top: 15px;
+}
+
+.chatUser {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+}
+
+.userName {
+    line-height: 1;
+}
+
+.lastMessage {
+    display: flex;
+    justify-content: space-between;
+}
+
+.userInfo {
+    width: 100%;
+    margin: auto 0 0 auto;
+}
+
+.unreadMessageCount {
+    width: 15px;
+    height: 15px;
+    border-radius: 50%;
+    background-color: red;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.unreadMessageCount p {
+    margin: 0;
+    color: white;
+    font-size: 9px;
+}
+
+.message, .chatTime {
+    color: #c8c8c8;
+    font-weight: lighter;
+}

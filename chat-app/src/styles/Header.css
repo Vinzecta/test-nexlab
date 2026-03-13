@@ -1,0 +1,29 @@
+.statusContainer {
+    display: flex;
+    gap: 5px;
+}
+
+.notificationIcon {
+    margin: auto 0;
+}
+
+p {
+    font-weight: bold;
+}
+
+.headerContainer {
+    width: 95%;
+    height: fit-content;
+    margin: 0 auto;
+}
+
+.header {
+    display: flex;
+    gap: 40px;
+    justify-content: flex-end;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: bold;
+}

@@ -1,0 +1,22 @@
+.chatInterfaceContainer {
+    width: 95%;
+    flex: 1;
+    margin: 0 auto;
+
+    display: flex;
+    min-height: 0;
+}
+
+.messageIcon {
+    font-size: 50px;
+}
+
+.selectChatContainer {
+    color: #6b7280;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+}
